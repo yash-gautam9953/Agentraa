@@ -9,15 +9,16 @@ export default function Footer() {
           <div className="max-w-md">
             <Link
               href="/"
-              className="inline-flex items-center mb-3 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+              className="inline-flex items-center mb-3 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
               aria-label="Agentraa Home"
             >
               <Image
-                src="/Agentraa Agency Orbital Logo.png"
+                src="/Agentraa Agency Logo.png"
                 alt="Agentraa Agency"
-                width={1536}
-                height={1024}
-                className="h-10 w-auto object-contain"
+                width={1600}
+                height={533}
+                unoptimized
+                className="h-12 w-auto object-contain"
               />
             </Link>
             <p className="text-sm text-[#475569] leading-relaxed">
@@ -28,25 +29,25 @@ export default function Footer() {
           <nav className="flex flex-wrap items-center gap-x-6 gap-y-2" aria-label="Footer navigation">
             <Link
               href="#solutions"
-              className="py-1.5 text-sm font-medium text-[#475569] hover:text-[#2563EB] transition-colors outline-none focus-visible:text-[#2563EB] focus-visible:underline"
+              className="py-1.5 text-sm font-medium text-[#475569] hover:text-brand-accent transition-colors outline-none focus-visible:text-brand-accent focus-visible:underline"
             >
               Solutions
             </Link>
             <Link
               href="#how-it-works"
-              className="py-1.5 text-sm font-medium text-[#475569] hover:text-[#2563EB] transition-colors outline-none focus-visible:text-[#2563EB] focus-visible:underline"
+              className="py-1.5 text-sm font-medium text-[#475569] hover:text-brand-accent transition-colors outline-none focus-visible:text-brand-accent focus-visible:underline"
             >
               How We Work
             </Link>
             <Link
               href="#our-work"
-              className="py-1.5 text-sm font-medium text-[#475569] hover:text-[#2563EB] transition-colors outline-none focus-visible:text-[#2563EB] focus-visible:underline"
+              className="py-1.5 text-sm font-medium text-[#475569] hover:text-brand-accent transition-colors outline-none focus-visible:text-brand-accent focus-visible:underline"
             >
               Our Work
             </Link>
             <Link
               href="#contact"
-              className="py-1.5 text-sm font-medium text-[#475569] hover:text-[#2563EB] transition-colors outline-none focus-visible:text-[#2563EB] focus-visible:underline"
+              className="py-1.5 text-sm font-medium text-[#475569] hover:text-brand-accent transition-colors outline-none focus-visible:text-brand-accent focus-visible:underline"
             >
               Contact
             </Link>

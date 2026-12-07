@@ -2,9 +2,10 @@
 
 @theme {
   --color-brand-navy: #0b1220;
-  --color-brand-blue: #2563eb;
-  --color-brand-cyan: #06b6d4;
-  --color-brand-violet: #7c3aed;
+  --color-brand-accent: #0038e8;
+  --color-brand-accent-hover: #002dc2;
+  --color-brand-accent-soft: #eff4ff;
+  --color-brand-accent-border: #c7d6ff;
   --color-brand-border: #e2e8f0;
   --color-brand-secondary: #475569;
   --color-brand-muted: #64748b;
@@ -16,11 +17,12 @@
 :root {
   --background: #ffffff;
   --foreground: #0b1220;
+  --site-header-height: 4rem;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: calc(var(--site-header-height) + 0.5rem);
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
@@ -41,7 +43,6 @@ main,
 main > section,
 main > section > div {
   min-width: 0;
-  max-width: 100%;
 }
 
 main > section {
@@ -68,6 +69,39 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --site-header-height: 5rem;
+  }
+}
+
+@media (max-width: 639px) and (max-height: 620px) {
+  #contact {
+    padding-block: 0.5rem;
+  }
+
+  #contact > div > div:first-child {
+    margin-bottom: 0.5rem;
+  }
+
+  #contact > div > div:nth-child(2) {
+    padding: 0.75rem;
+  }
+
+  #contact form > :not(:first-child) {
+    margin-block-start: 0.5rem;
+  }
+
+  #contact > div > div:first-child > p:last-child {
+    display: none;
+  }
+
+  #contact h2 {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

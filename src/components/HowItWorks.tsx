@@ -21,10 +21,10 @@ const STEPS = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="scroll-mt-20 bg-[#F8FAFC] py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="how-it-works" className="bg-[#F8FAFC] py-16 sm:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10 sm:mb-12">
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#2563EB] mb-2">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
             How We Work
           </p>
           <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#0B1220] mb-3">
@@ -41,7 +41,7 @@ export default function HowItWorks() {
               key={step.number}
               className="bg-white border border-[#E2E8F0] rounded-xl p-6 sm:p-7"
             >
-              <span className="inline-block text-xs font-bold tracking-wider text-[#2563EB] bg-blue-50 border border-blue-100 px-2.5 py-1 rounded-md mb-4">
+              <span className="inline-block text-xs font-bold tracking-wider text-brand-accent bg-brand-accent-soft border border-brand-accent-border px-2.5 py-1 rounded-md mb-4">
                 STEP {step.number}
               </span>
               <h3 className="text-lg sm:text-xl font-semibold text-[#0B1220] mb-2.5">

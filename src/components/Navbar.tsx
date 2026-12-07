@@ -46,16 +46,17 @@ export default function Navbar() {
             {/* Logo */}
             <Link
               href="/"
-              className="inline-flex min-h-11 items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+              className="inline-flex min-h-11 items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
               aria-label="Agentraa Home"
             >
               <Image
-                src="/Agentraa Agency Orbital Logo.png"
+                src="/Agentraa Agency Logo.png"
                 alt="Agentraa Agency"
-                width={1536}
-                height={1024}
+                width={1600}
+                height={533}
+                unoptimized
                 priority
-                className="h-9 sm:h-11 w-auto object-contain"
+                className="h-12 sm:h-14 w-auto object-contain"
               />
             </Link>
 
@@ -65,7 +66,7 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="text-sm font-medium text-[#475569] hover:text-[#2563EB] transition-colors py-1 rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+                  className="text-sm font-medium text-[#475569] hover:text-brand-accent transition-colors py-1 rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
                 >
                   {link.name}
                 </Link>
@@ -76,7 +77,7 @@ export default function Navbar() {
             <div className="hidden md:block">
               <Link
                 href="#contact"
-                className="inline-flex min-h-11 items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700 rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2563EB]"
+                className="inline-flex min-h-11 items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accent-hover rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-accent"
               >
                 Discuss Your Project
               </Link>
@@ -86,7 +87,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden min-h-11 min-w-11 flex items-center justify-center text-[#0B1220] hover:bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+              className="md:hidden min-h-11 min-w-11 flex items-center justify-center text-[#0B1220] hover:bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
               aria-label={isMobileMenuOpen ? "Close mobile menu" : "Open mobile menu"}
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-navigation"
@@ -113,16 +114,17 @@ export default function Navbar() {
           >
             <div className="flex items-center justify-between pb-5 border-b border-[#E2E8F0]">
               <Image
-                src="/Agentraa Agency Orbital Logo.png"
+                src="/Agentraa Agency Logo.png"
                 alt="Agentraa Agency"
-                width={1536}
-                height={1024}
-                className="h-9 w-auto object-contain"
+                width={1600}
+                height={533}
+                unoptimized
+                className="h-11 w-auto object-contain"
               />
               <button
                 type="button"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="min-h-11 min-w-11 flex items-center justify-center text-[#475569] hover:text-[#0B1220] bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+                className="min-h-11 min-w-11 flex items-center justify-center text-[#475569] hover:text-[#0B1220] bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
                 aria-label="Close mobile menu"
               >
                 <X className="w-5 h-5" />
@@ -135,7 +137,7 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="flex min-h-12 items-center rounded-lg px-3 text-base font-medium text-[#0B1220] hover:bg-[#F8FAFC] hover:text-[#2563EB] transition-colors outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+                  className="flex min-h-12 items-center rounded-lg px-3 text-base font-medium text-[#0B1220] hover:bg-[#F8FAFC] hover:text-brand-accent transition-colors outline-none focus-visible:ring-2 focus-visible:ring-brand-accent"
                 >
                   {link.name}
                 </Link>
@@ -146,7 +148,7 @@ export default function Navbar() {
               <Link
                 href="#contact"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex min-h-12 items-center justify-center w-full px-5 py-3 text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700 rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2563EB]"
+                className="flex min-h-12 items-center justify-center w-full px-5 py-3 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accent-hover rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-accent"
               >
                 Discuss Your Project
               </Link>

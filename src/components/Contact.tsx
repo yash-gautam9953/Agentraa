@@ -64,25 +64,25 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="scroll-mt-20 bg-[#F8FAFC] py-16 sm:py-20">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#2563EB] mb-2">
+    <section id="contact" className="min-h-[calc(100svh-4.5625rem)] sm:min-h-[calc(100svh-5.5625rem)] flex items-center bg-[#F8FAFC] py-5 sm:py-10">
+      <div className="w-full max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-5 sm:mb-8">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
             Contact
           </p>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#0B1220] mb-3">
-            Have a Business Challenge? Let&apos;s Solve It.
+          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#0B1220] mb-2 sm:mb-3">
+            Let&apos;s Solve Your Business Challenge.
           </h2>
           <p className="text-base text-[#475569]">
             Share a brief overview of what you need help with and we&apos;ll respond with practical next steps.
           </p>
         </div>
 
-        <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 md:p-10 shadow-xs">
+        <div className="bg-white border border-[#E2E8F0] rounded-2xl p-4 sm:p-8 md:p-10 shadow-xs">
           {isSubmitted ? (
             <div className="text-center py-8 sm:py-10">
-              <div className="w-14 h-14 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center mx-auto mb-5">
-                <CheckCircle2 className="w-7 h-7 text-[#2563EB]" />
+              <div className="w-14 h-14 rounded-full bg-brand-accent-soft border border-brand-accent-border flex items-center justify-center mx-auto mb-5">
+                <CheckCircle2 className="w-7 h-7 text-brand-accent" />
               </div>
               <h3 className="text-2xl font-bold text-[#0B1220] mb-2">
                 Inquiry Received
@@ -92,7 +92,7 @@ export default function Contact() {
               </p>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-5">
               {/* Honeypot field for bot protection */}
               <input
                 type="text"
@@ -105,11 +105,11 @@ export default function Contact() {
                 className="hidden"
               />
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-2 gap-3 sm:gap-5">
                 <div>
                   <label
                     htmlFor="contact-name"
-                    className="block text-sm font-medium text-[#0B1220] mb-1.5"
+                    className="block text-xs sm:text-sm font-medium text-[#0B1220] mb-1 sm:mb-1.5"
                   >
                     Name *
                   </label>
@@ -122,14 +122,14 @@ export default function Contact() {
                     onChange={handleChange}
                     maxLength={120}
                     placeholder="Your full name"
-                    className="w-full min-h-12 bg-white border border-[#E2E8F0] rounded-lg px-4 py-3 text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 transition-colors"
+                    className="w-full min-h-11 bg-white border border-[#E2E8F0] rounded-lg px-2.5 sm:px-4 py-2.5 text-sm text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-brand-accent focus:ring-2 focus:ring-brand-accent/20 transition-colors"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="contact-email"
-                    className="block text-sm font-medium text-[#0B1220] mb-1.5"
+                    className="block text-xs sm:text-sm font-medium text-[#0B1220] mb-1 sm:mb-1.5"
                   >
                     Email *
                   </label>
@@ -141,8 +141,8 @@ export default function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     maxLength={254}
-                    placeholder="you@company.com"
-                    className="w-full min-h-12 bg-white border border-[#E2E8F0] rounded-lg px-4 py-3 text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 transition-colors"
+                    placeholder="you@email.com"
+                    className="w-full min-h-11 bg-white border border-[#E2E8F0] rounded-lg px-2.5 sm:px-4 py-2.5 text-sm text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-brand-accent focus:ring-2 focus:ring-brand-accent/20 transition-colors"
                   />
                 </div>
               </div>
@@ -150,7 +150,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor="contact-company"
-                  className="block text-sm font-medium text-[#0B1220] mb-1.5"
+                  className="block text-xs sm:text-sm font-medium text-[#0B1220] mb-1 sm:mb-1.5"
                 >
                   Company <span className="text-[#64748B] font-normal">(optional)</span>
                 </label>
@@ -162,14 +162,14 @@ export default function Contact() {
                   onChange={handleChange}
                   maxLength={150}
                   placeholder="Your company or organization"
-                  className="w-full min-h-12 bg-white border border-[#E2E8F0] rounded-lg px-4 py-3 text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 transition-colors"
+                  className="w-full min-h-11 bg-white border border-[#E2E8F0] rounded-lg px-3 sm:px-4 py-2.5 text-sm text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-brand-accent focus:ring-2 focus:ring-brand-accent/20 transition-colors"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="contact-problem"
-                  className="block text-sm font-medium text-[#0B1220] mb-1.5"
+                  className="block text-xs sm:text-sm font-medium text-[#0B1220] mb-1 sm:mb-1.5"
                 >
                   Tell us about your business problem *
                 </label>
@@ -179,10 +179,10 @@ export default function Contact() {
                   name="challenge"
                   value={formData.challenge}
                   onChange={handleChange}
-                  rows={4}
+                  rows={3}
                   maxLength={1500}
                   placeholder="Briefly describe the bottleneck, system, or project you need help with."
-                  className="w-full bg-white border border-[#E2E8F0] rounded-lg px-4 py-3 text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 transition-colors resize-y"
+                  className="w-full min-h-20 bg-white border border-[#E2E8F0] rounded-lg px-3 sm:px-4 py-2.5 text-sm text-[#0B1220] placeholder:text-[#64748B] focus:outline-none focus:border-brand-accent focus:ring-2 focus:ring-brand-accent/20 transition-colors resize-y"
                 />
               </div>
 
@@ -199,7 +199,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full sm:w-auto min-h-12 inline-flex items-center justify-center gap-2 px-7 py-3 bg-[#2563EB] hover:bg-blue-700 text-white font-semibold rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#2563EB]"
+                className="w-full sm:w-auto min-h-11 inline-flex items-center justify-center gap-2 px-7 py-2.5 text-sm sm:text-base bg-brand-accent hover:bg-brand-accent-hover text-white font-semibold rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-accent"
               >
                 {isSubmitting ? "Sending..." : "Send Inquiry"}
                 {!isSubmitting && <ArrowRight className="w-4 h-4" />}

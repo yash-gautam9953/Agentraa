@@ -35,10 +35,10 @@ const SOLUTIONS = [
 
 export default function OurSolutions() {
   return (
-    <section id="solutions" className="scroll-mt-20 bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="solutions" className="bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10 sm:mb-12">
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#2563EB] mb-2">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
             Our Solutions
           </p>
           <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#0B1220] mb-3">
@@ -57,7 +57,7 @@ export default function OurSolutions() {
                 key={solution.title}
                 className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-6"
               >
-                <div className="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] text-[#2563EB] flex items-center justify-center mb-4">
+                <div className="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] text-brand-accent flex items-center justify-center mb-4">
                   <Icon className="w-5 h-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-[#0B1220] mb-2">
