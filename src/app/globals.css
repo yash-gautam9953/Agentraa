@@ -1,14 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-navy: #0b1220;
-  --color-brand-accent: #0038e8;
-  --color-brand-accent-hover: #002dc2;
-  --color-brand-accent-soft: #eff4ff;
-  --color-brand-accent-border: #c7d6ff;
-  --color-brand-border: #e2e8f0;
-  --color-brand-secondary: #475569;
-  --color-brand-muted: #64748b;
+  --color-brand-accent: #2563eb;
+  --color-brand-accent-hover: #1d4ed8;
+  --color-brand-accent-soft: #eff6ff;
+  --color-brand-accent-border: #bfdbfe;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
@@ -77,29 +73,8 @@ h6 {
 }
 
 @media (max-width: 639px) and (max-height: 620px) {
-  #contact {
-    padding-block: 0.5rem;
-  }
-
-  #contact > div > div:first-child {
-    margin-bottom: 0.5rem;
-  }
-
-  #contact > div > div:nth-child(2) {
-    padding: 0.75rem;
-  }
-
-  #contact form > :not(:first-child) {
-    margin-block-start: 0.5rem;
-  }
-
-  #contact > div > div:first-child > p:last-child {
-    display: none;
-  }
-
-  #contact h2 {
-    font-size: 1.25rem;
-    line-height: 1.2;
+  .hero-section {
+    padding-block: 1.75rem;
   }
 }
 

@@ -64,7 +64,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="min-h-[calc(100svh_-_var(--site-header-height)_-_0.75rem)] flex items-center bg-[#F8FAFC] py-3 sm:py-8">
+    <section id="contact" className="bg-[#F8FAFC] py-12 sm:py-16 lg:py-20">
       <div className="w-full max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-5 sm:mb-8">
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
@@ -105,7 +105,7 @@ export default function Contact() {
                 className="hidden"
               />
 
-              <div className="grid grid-cols-2 gap-3 sm:gap-5">
+              <div className="grid grid-cols-1 gap-4 min-[420px]:grid-cols-2 sm:gap-5">
                 <div>
                   <label
                     htmlFor="contact-name"

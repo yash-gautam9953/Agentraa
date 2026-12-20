@@ -31,9 +31,9 @@ const PILLARS = [
 
 export default function Hero() {
   return (
-    <section id="hero" className="hero-section flex min-h-[calc(100svh_-_var(--site-header-height))] items-center bg-white py-8 sm:py-10 lg:py-14 border-b border-[#E2E8F0]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+    <section id="hero" className="hero-section flex items-center bg-white py-12 sm:min-h-[calc(100svh_-_var(--site-header-height))] sm:py-12 lg:py-16 border-b border-[#E2E8F0]">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left: Core Positioning */}
           <div className="text-center lg:col-span-7 lg:text-left">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] text-xs sm:text-sm font-medium text-[#0B1220] mb-4 sm:mb-6">
@@ -41,7 +41,7 @@ export default function Hero() {
               Your Technology Solutions Partner
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-[#0B1220] leading-[1.1] mb-5">
+            <h1 className="text-[2rem] leading-[1.08] sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-[#0B1220] mb-5">
               We Solve Business Problems with Technology.
             </h1>
 
@@ -49,7 +49,7 @@ export default function Hero() {
               We build software, automate workflows, and secure the systems businesses need to work smarter and grow.
             </p>
 
-            <div className="mx-auto flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:flex-nowrap sm:justify-center sm:gap-4 lg:mx-0 lg:justify-start">
+            <div className="mx-auto flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4 lg:mx-0 lg:justify-start">
               <Link
                 href="#contact"
                 className="inline-flex min-h-12 items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-semibold text-white bg-brand-accent hover:bg-brand-accent-hover rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-accent"
