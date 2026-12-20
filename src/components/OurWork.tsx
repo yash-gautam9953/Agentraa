@@ -27,7 +27,7 @@ const WORK_ITEMS = [
 
 export default function OurWork() {
   return (
-    <section id="our-work" className="bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="our-work" className="bg-white py-12 sm:py-16 lg:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10 sm:mb-12">
           <div className="max-w-2xl">
@@ -50,11 +50,11 @@ export default function OurWork() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6">
           {WORK_ITEMS.map((item) => (
             <div
               key={item.title}
-              className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-6 flex flex-col"
+              className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-5 sm:p-6 flex flex-col"
             >
               <span className="inline-flex w-fit items-center text-xs font-medium text-brand-accent bg-brand-accent-soft border border-brand-accent-border px-2.5 py-1 rounded-md mb-4">
                 {item.label}

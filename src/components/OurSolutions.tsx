@@ -35,7 +35,7 @@ const SOLUTIONS = [
 
 export default function OurSolutions() {
   return (
-    <section id="solutions" className="bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="solutions" className="bg-white py-12 sm:py-16 lg:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10 sm:mb-12">
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
@@ -55,7 +55,7 @@ export default function OurSolutions() {
             return (
               <div
                 key={solution.title}
-                className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-6"
+                className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-5 sm:p-6"
               >
                 <div className="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] text-brand-accent flex items-center justify-center mb-4">
                   <Icon className="w-5 h-5" />

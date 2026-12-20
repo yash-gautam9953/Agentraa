@@ -58,7 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${outfit.variable} font-sans min-h-screen bg-white text-[#0B1220] flex flex-col antialiased selection:bg-brand-accent/15 selection:text-[#0B1220] overflow-x-clip`}
+        className={`${inter.variable} ${outfit.variable} font-sans min-h-screen bg-white text-[#0B1220] flex flex-col antialiased selection:bg-brand-accent/15 selection:text-[#0B1220]`}
       >
         <Navbar />
         <main className="flex-1">{children}</main>

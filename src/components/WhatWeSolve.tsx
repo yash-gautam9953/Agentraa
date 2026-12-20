@@ -35,9 +35,10 @@ const PROBLEMS = [
 
 export default function WhatWeSolve() {
   return (
-    <section id="what-we-solve" className="bg-[#F8FAFC] py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="what-we-solve" className="bg-[#F8FAFC] py-12 sm:py-16 lg:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mb-10 sm:mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12">
+        <div className="max-w-2xl lg:col-span-4">
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
             What We Solve
           </p>
@@ -49,26 +50,29 @@ export default function WhatWeSolve() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 lg:col-span-8">
           {PROBLEMS.map((problem) => {
             const Icon = problem.icon;
             return (
               <div
                 key={problem.title}
-                className="bg-white border border-[#E2E8F0] rounded-xl p-6 flex flex-col"
+                className="flex items-start gap-3.5 border-b border-[#E2E8F0] py-4 sm:py-5 last:border-b-0"
               >
-                <div className="w-10 h-10 rounded-lg bg-brand-accent-soft border border-brand-accent-border text-brand-accent flex items-center justify-center mb-4">
+                <div className="mt-0.5 w-9 h-9 rounded-lg bg-white border border-brand-accent-border text-brand-accent flex items-center justify-center shrink-0">
                   <Icon className="w-5 h-5" />
                 </div>
-                <h3 className="text-lg font-semibold text-[#0B1220] mb-2">
-                  {problem.title}
-                </h3>
-                <p className="text-sm sm:text-base text-[#475569] leading-relaxed">
-                  {problem.description}
-                </p>
+                <div className="min-w-0">
+                  <h3 className="text-base font-semibold text-[#0B1220] mb-1.5">
+                    {problem.title}
+                  </h3>
+                  <p className="text-sm text-[#475569] leading-relaxed">
+                    {problem.description}
+                  </p>
+                </div>
               </div>
             );
           })}
+        </div>
         </div>
       </div>
     </section>

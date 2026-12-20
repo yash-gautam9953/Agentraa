@@ -31,12 +31,12 @@ const PILLARS = [
 
 export default function Hero() {
   return (
-    <section className="flex min-h-[calc(100svh_-_var(--site-header-height))] items-center bg-white py-10 sm:py-14 lg:py-16 border-b border-[#E2E8F0]">
+    <section id="hero" className="hero-section flex min-h-[calc(100svh_-_var(--site-header-height))] items-center bg-white py-8 sm:py-10 lg:py-14 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
           {/* Left: Core Positioning */}
           <div className="text-center lg:col-span-7 lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] text-xs sm:text-sm font-medium text-[#0B1220] mb-6">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] text-xs sm:text-sm font-medium text-[#0B1220] mb-4 sm:mb-6">
               <span className="w-2 h-2 rounded-full bg-brand-accent" aria-hidden="true" />
               Your Technology Solutions Partner
             </div>
@@ -45,11 +45,11 @@ export default function Hero() {
               We Solve Business Problems with Technology.
             </h1>
 
-            <p className="mx-auto text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl mb-8 lg:mx-0">
-              From software development and AI automation to cloud infrastructure and cybersecurity, we help businesses solve challenges with the right technology.
+            <p className="mx-auto text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl mb-6 sm:mb-8 lg:mx-0">
+              We build software, automate workflows, and secure the systems businesses need to work smarter and grow.
             </p>
 
-            <div className="mx-auto flex max-w-sm flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4 lg:mx-0 lg:justify-start">
+            <div className="mx-auto flex w-full max-w-sm flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:flex-nowrap sm:justify-center sm:gap-4 lg:mx-0 lg:justify-start">
               <Link
                 href="#contact"
                 className="inline-flex min-h-12 items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-semibold text-white bg-brand-accent hover:bg-brand-accent-hover rounded-lg transition-colors outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand-accent"
@@ -67,28 +67,28 @@ export default function Hero() {
           </div>
 
           {/* Right: Clean Capabilities Summary Card */}
-          <div className="mx-auto w-full max-w-xl lg:col-span-5 lg:max-w-none">
-            <div className="rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] p-6 sm:p-7">
+          <div className="hero-capabilities hidden sm:block mx-auto w-full max-w-xl lg:col-span-5 lg:max-w-none">
+            <div className="rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] p-4 sm:p-5 lg:p-7">
               <div className="mx-auto h-1 w-16 rounded-full bg-gradient-to-r from-brand-accent to-brand-accent-hover mb-5 lg:mx-0" />
               <h2 className="text-center text-base font-semibold text-[#0B1220] mb-4 lg:text-left">
                 How We Help Businesses Grow
               </h2>
-              <ul className="space-y-3.5">
+              <ul className="grid grid-cols-2 gap-2 lg:block lg:space-y-3.5">
                 {PILLARS.map((item) => {
                   const Icon = item.icon;
                   return (
                     <li
                       key={item.title}
-                      className="flex items-start gap-3.5 rounded-xl bg-white border border-[#E2E8F0] p-3.5"
+                      className="flex items-start gap-2 lg:gap-3.5 rounded-xl bg-white border border-[#E2E8F0] p-2.5 lg:p-3.5"
                     >
-                      <div className="w-9 h-9 rounded-lg bg-brand-accent-soft text-brand-accent flex items-center justify-center shrink-0">
+                      <div className="w-8 h-8 lg:w-9 lg:h-9 rounded-lg bg-brand-accent-soft text-brand-accent flex items-center justify-center shrink-0">
                         <Icon className="w-4 h-4" />
                       </div>
                       <div className="min-w-0">
-                        <div className="text-sm font-semibold text-[#0B1220]">
+                        <div className="text-xs sm:text-sm font-semibold text-[#0B1220]">
                           {item.title}
                         </div>
-                        <div className="text-xs sm:text-sm text-[#475569]">
+                        <div className="hidden lg:block text-sm text-[#475569]">
                           {item.detail}
                         </div>
                       </div>

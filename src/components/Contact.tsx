@@ -64,7 +64,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="min-h-[calc(100svh-4.5625rem)] sm:min-h-[calc(100svh-5.5625rem)] flex items-center bg-[#F8FAFC] py-5 sm:py-10">
+    <section id="contact" className="min-h-[calc(100svh_-_var(--site-header-height)_-_0.75rem)] flex items-center bg-[#F8FAFC] py-3 sm:py-8">
       <div className="w-full max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-5 sm:mb-8">
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">

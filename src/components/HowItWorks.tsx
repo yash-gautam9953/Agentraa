@@ -21,7 +21,7 @@ const STEPS = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-[#F8FAFC] py-16 sm:py-20 border-b border-[#E2E8F0]">
+    <section id="how-it-works" className="bg-[#F8FAFC] py-12 sm:py-16 lg:py-20 border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10 sm:mb-12">
           <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-brand-accent mb-2">
@@ -35,7 +35,7 @@ export default function HowItWorks() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {STEPS.map((step) => (
             <div
               key={step.number}
